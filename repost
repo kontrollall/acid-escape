@@ -1,0 +1,62 @@
+local Library = loadstring(Game:HttpGet("https://raw.githubusercontent.com/bloodball/-back-ups-for-libs/main/wizard"))()
+local Window = Library:NewWindow("Script")
+ 
+local Tab = Window:NewSection("Credits: TGMANKASKE")
+
+Tab:CreateButton("Inf. Money", function()
+
+local args = {
+	1e9
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Honeypot"):WaitForChild("Internal"):WaitForChild("RemoteStorage"):WaitForChild("AwardSpinCash - RemoteEvent"):FireServer(unpack(args))
+
+end)
+
+Tab:CreateButton("Equip VIP Morph", function()
+
+local args = {
+	"Mr. Rich"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Honeypot"):WaitForChild("Internal"):WaitForChild("RemoteStorage"):WaitForChild("EquipMorph - RemoteEvent"):FireServer(unpack(args))
+
+end)
+
+Tab:CreateButton("Equip VIP Pet", function()
+
+local args = {
+	17
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Honeypot"):WaitForChild("Internal"):WaitForChild("RemoteStorage"):WaitForChild("BuyPet - RemoteEvent"):FireServer(unpack(args))
+
+end)
+
+
+Tab:CreateToggle("Inf. Spin", function(no)
+_G.Getsds = no
+while _G.Getsds== true do
+    wait() 
+
+local args = {
+	9
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Honeypot"):WaitForChild("Internal"):WaitForChild("RemoteStorage"):WaitForChild("ClaimPlaytimeReward - RemoteEvent"):FireServer(unpack(args))
+
+
+end
+end)
+
+
+
+   local Tab = Window:NewSection("Links")
+
+Tab:CreateButton("Discord GP", function()
+
+  setclipboard('https://discord.gg/esYJzYnsfC')
+
+end)
+                     
+Tab:CreateButton("Youtube CH", function()
+
+  setclipboard('https://www.youtube.com/@TGMANKASKE')
+
+end)         
